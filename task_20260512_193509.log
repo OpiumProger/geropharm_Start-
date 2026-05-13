@@ -1,0 +1,182 @@
+19:35:09 | INFO     | [Task] Логгер инициализирован: task_20260512_193509.log
+19:35:09 | INFO     | [Task] ==================================================
+  УСТАНОВКА ЗАВИСИМОСТЕЙ
+==================================================
+19:35:13 | INFO     | [Task]   ✓ openmm
+19:35:18 | INFO     | [Task]   ✓ pdbfixer
+19:35:24 | INFO     | [Task]   ✓ MDAnalysis
+19:35:29 | INFO     | [Task]   ✓ biopython
+19:35:31 | INFO     | [Task]   ✓ py3Dmol
+19:35:33 | INFO     | [Task]   ✓ freesasa
+19:35:36 | INFO     | [Task]   ✓ numpy
+19:35:38 | INFO     | [Task]   ✓ pandas
+19:35:41 | INFO     | [Task]   ✓ scipy
+19:35:43 | INFO     | [Task]   ✓ matplotlib
+19:35:45 | INFO     | [Task]   ✓ seaborn
+19:35:48 | INFO     | [Task]   ✓ requests
+19:35:48 | INFO     | [Task] 
+  Установлено: 12/12
+19:35:49 | INFO     | [Task] Проверка импортов...
+19:35:49 | INFO     | [Task]   ✓ numpy
+19:35:49 | INFO     | [Task]   ✓ pandas
+19:35:49 | INFO     | [Task]   ✓ scipy
+19:35:49 | INFO     | [Task]   ✓ MDAnalysis
+19:35:49 | INFO     | [Task]   ✓ Bio
+19:35:49 | INFO     | [Task]   ✓ py3Dmol
+19:35:49 | INFO     | [Task]   ✓ freesasa
+19:35:49 | INFO     | [Task]   ✓ pdbfixer
+19:35:49 | INFO     | [Task]   ✓ openmm
+19:35:49 | INFO     | [Task]   ✓ matplotlib
+19:35:49 | INFO     | [Task]   ✓ seaborn
+19:35:49 | INFO     | [Task]   ✓ requests
+19:35:49 | INFO     | [Task] Bootstrap завершён: библиотеки загружены.
+
+19:36:07 | INFO     | [Task] ШАГ 1: Загрузка структуры...
+19:36:07 | INFO     | [Task]   ✓ 3LNZ.pdb (619 КБ)
+19:36:08 | INFO     | [Task] ШАГ 2: Очистка — оставляем цепи A и B
+19:36:08 | INFO     | [Task] Цепей всего: 16 — ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P']
+19:36:09 | INFO     | [Task] Атомов: 7004 → 797
+19:36:09 | INFO     | [Task] Сохранён: 3lnz_AB_clean.pdb
+19:36:09 | INFO     | [Task] Остатки цепи A (85): 25...109
+19:36:09 | INFO     | [Task] Остатки цепи B (11): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+19:36:12 | INFO     | [Task] ШАГ 3: Протонирование при pH=7.4...
+19:36:13 | INFO     | [Task]   Добавлено водородов: 828
+19:36:13 | INFO     | [Task]   ✓ Сохранён: 3lnz_AB_protonated.pdb
+19:36:14 | INFO     | [Task] ШАГ 4: Релаксация (минимизация энергии)...
+19:38:44 | INFO     | [Task]   E_init = 23116 кДж/моль
+19:38:44 | INFO     | [Task]   E_final = -14646 кДж/моль
+19:38:44 | INFO     | [Task]   dE = 37761 кДж/моль
+19:38:44 | INFO     | [Task]   Сохранён: 3lnz_AB_relaxed.pdb
+19:39:01 | INFO     | [Task] ШАГ 5: Расчёт RMSD (финал vs исходный кристалл)...
+19:39:01 | INFO     | [Task]   RMSD backbone            : 0.380 Å
+19:39:01 | INFO     | [Task]   RMSD MDM2 (цепь A)       : 0.379 Å
+19:39:01 | INFO     | [Task]   RMSD PMI (цепь B)        : 0.296 Å
+19:39:01 | INFO     | [Task]   RMSD CA                  : 0.351 Å
+19:39:01 | INFO     | [Task]   RMSD N                   : 0.336 Å
+19:39:01 | INFO     | [Task]   RMSD C                   : 0.355 Å
+19:40:46 | INFO     | [Task] DSASACalculator инициализирован
+19:40:46 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:40:46 | INFO     | [Task] ==================================================
+19:40:46 | INFO     | [Task] НАЧАЛО РАСЧЁТА dSASA
+19:40:46 | INFO     | [Task] ==================================================
+19:40:46 | INFO     | [Task]   SASA свободного PMI: 1266 Å²
+19:40:46 | INFO     | [Task]   SASA свободного MDM2: 5628 Å²
+19:40:46 | INFO     | [Task]   SASA комплекса: 5791 Å²
+19:40:46 | INFO     | [Task]   dSASA интерфейса: 1103 Å²
+19:40:46 | INFO     | [Task]   Контактирующих атомов PMI: 108
+19:40:46 | INFO     | [Task]   dSASA = 1103 Å²
+19:40:46 | INFO     | [Task]   Площадь контакта = 552 Å²
+19:40:46 | INFO     | [Task]   % PMI спрятано = 43.6%
+19:40:46 | INFO     | [Task] Сохранено: output_task2/dsasa_results.csv
+19:40:48 | INFO     | [Task] RSACalculator инициализирован
+19:40:48 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:40:48 | INFO     | [Task]   Classifier: naccess
+19:40:48 | INFO     | [Task] ==================================================
+19:40:48 | INFO     | [Task] НАЧАЛО РАСЧЁТА RSA
+19:40:48 | INFO     | [Task] ==================================================
+19:40:48 | INFO     | [Task]   Свободный PMI: 11 остатков
+19:40:48 | INFO     | [Task]   Комплекс: SASA=5791 Å²
+19:40:48 | INFO     | [Task] ✓ Расчёт завершён: 11 остатков
+19:40:48 | INFO     | [Task] Сохранено: output_task2/rsa_results.csv
+19:40:49 | INFO     | [Task] HBondAnalyzer инициализирован
+19:40:49 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:40:49 | INFO     | [Task] ==================================================
+19:40:49 | INFO     | [Task] НАЧАЛО ПОИСКА H-СВЯЗЕЙ
+19:40:49 | INFO     | [Task] ==================================================
+19:40:50 | INFO     | [Task]   Найдено H-связей: 82
+19:41:42 | INFO     | [Task] DSASACalculator инициализирован
+19:41:42 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:41:42 | INFO     | [Task] ==================================================
+19:41:42 | INFO     | [Task] НАЧАЛО РАСЧЁТА dSASA
+19:41:42 | INFO     | [Task] ==================================================
+19:41:42 | INFO     | [Task]   SASA свободного PMI: 1266 Å²
+19:41:42 | INFO     | [Task]   SASA свободного MDM2: 5628 Å²
+19:41:42 | INFO     | [Task]   SASA комплекса: 5791 Å²
+19:41:42 | INFO     | [Task]   dSASA интерфейса: 1103 Å²
+19:41:42 | INFO     | [Task]   Контактирующих атомов PMI: 108
+19:41:42 | INFO     | [Task]   dSASA = 1103 Å²
+19:41:42 | INFO     | [Task]   Площадь контакта = 552 Å²
+19:41:42 | INFO     | [Task]   % PMI спрятано = 43.6%
+19:41:42 | INFO     | [Task] Сохранено: output_task2/dsasa_results.csv
+19:41:45 | INFO     | [Task] RSACalculator инициализирован
+19:41:45 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:41:45 | INFO     | [Task]   Classifier: naccess
+19:41:45 | INFO     | [Task] ==================================================
+19:41:45 | INFO     | [Task] НАЧАЛО РАСЧЁТА RSA
+19:41:45 | INFO     | [Task] ==================================================
+19:41:45 | INFO     | [Task]   Свободный PMI: 11 остатков
+19:41:45 | INFO     | [Task]   Комплекс: SASA=5791 Å²
+19:41:45 | INFO     | [Task] ✓ Расчёт завершён: 11 остатков
+19:41:45 | INFO     | [Task] Сохранено: output_task2/rsa_results.csv
+19:41:47 | INFO     | [Task] HBondAnalyzer инициализирован
+19:41:47 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:41:47 | INFO     | [Task] ==================================================
+19:41:47 | INFO     | [Task] НАЧАЛО ПОИСКА H-СВЯЗЕЙ
+19:41:47 | INFO     | [Task] ==================================================
+19:41:47 | INFO     | [Task]   Найдено H-связей: 82
+19:43:53 | INFO     | [Task] DSASACalculator инициализирован
+19:43:53 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:43:53 | INFO     | [Task] ==================================================
+19:43:53 | INFO     | [Task] НАЧАЛО РАСЧЁТА dSASA
+19:43:53 | INFO     | [Task] ==================================================
+19:43:53 | INFO     | [Task]   SASA свободного PMI: 1266 Å²
+19:43:53 | INFO     | [Task]   SASA свободного MDM2: 5628 Å²
+19:43:53 | INFO     | [Task]   SASA комплекса: 5791 Å²
+19:43:53 | INFO     | [Task]   dSASA интерфейса: 1103 Å²
+19:43:53 | INFO     | [Task]   Контактирующих атомов PMI: 108
+19:43:53 | INFO     | [Task]   dSASA = 1103 Å²
+19:43:53 | INFO     | [Task]   Площадь контакта = 552 Å²
+19:43:53 | INFO     | [Task]   % PMI спрятано = 43.6%
+19:43:53 | INFO     | [Task] Сохранено: output_task2/dsasa_results.csv
+19:43:55 | INFO     | [Task] RSACalculator инициализирован
+19:43:55 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:43:55 | INFO     | [Task]   Classifier: naccess
+19:43:55 | INFO     | [Task] ==================================================
+19:43:55 | INFO     | [Task] НАЧАЛО РАСЧЁТА RSA
+19:43:55 | INFO     | [Task] ==================================================
+19:43:55 | INFO     | [Task]   Свободный PMI: 11 остатков
+19:43:55 | INFO     | [Task]   Комплекс: SASA=5791 Å²
+19:43:55 | INFO     | [Task] ✓ Расчёт завершён: 11 остатков
+19:43:55 | INFO     | [Task] Сохранено: output_task2/rsa_results.csv
+19:43:57 | INFO     | [Task] HBondAnalyzer инициализирован
+19:43:57 | INFO     | [Task]   PDB: /content/3lnz_AB_relaxed.pdb
+19:43:57 | INFO     | [Task] ==================================================
+19:43:57 | INFO     | [Task] НАЧАЛО ПОИСКА H-СВЯЗЕЙ
+19:43:57 | INFO     | [Task] ==================================================
+19:43:57 | INFO     | [Task]   Найдено H-связей: 82
+19:43:57 | INFO     | [Task]   Межмолекулярных: 3
+19:43:57 | INFO     | [Task]   Внутри PMI: 9
+19:43:57 | INFO     | [Task]   Внутри MDM2: 70
+19:43:57 | INFO     | [Task] ✓ Сохранено: output_task2/hbonds_results.csv
+19:44:00 | INFO     | [Task] InterfaceMetricsCalculator инициализирован
+19:44:00 | INFO     | [Task] =============================================
+19:44:00 | INFO     | [Task] РАСЧЁТ ДОПОЛНИТЕЛЬНЫХ МЕТРИК
+19:44:00 | INFO     | [Task] =============================================
+19:44:00 | INFO     | [Task]   Плотность контактов: 1.91 конт/Å²
+19:44:00 | INFO     | [Task]   Атомов PMI в интерфейсе: 108/177 (61%)
+19:44:00 | INFO     | [Task]   π-π stacking: 2 пар
+19:44:00 | INFO     | [Task]   π-катионных: 0 пар
+19:44:00 | INFO     | [Task]   Normalized Burial Score: 0.160
+19:44:00 | INFO     | [Task]   Плотность: 1.91 конт/Å²
+19:44:00 | INFO     | [Task]   π-π: 2, π-катион: 0
+19:44:00 | INFO     | [Task]   Norm. Burial: 0.160
+19:44:00 | INFO     | [Task] Сохранено: output_task2/interface_metrics.csv
+19:44:31 | INFO     | [Task] FoldX инициализирован
+19:44:31 | INFO     | [Task] ==================================================
+19:44:31 | INFO     | [Task] УСТАНОВКА FoldX
+19:44:31 | INFO     | [Task] ==================================================
+19:44:31 | INFO     | [Task]   ZIP: /content/foldx5_Linux.zip
+19:44:31 | INFO     | [Task]   Установка в: /content/foldx
+19:44:31 | INFO     | [Task] FoldX установлен: /content/foldx/foldx_20270131
+19:44:31 | INFO     | [Task] Тестовый запуск...
+19:44:32 | INFO     | [Task]  Тест пройден
+19:44:32 | INFO     | [Task]     ********************************************
+19:44:32 | INFO     | [Task]     ***                                      ***
+19:44:32 | INFO     | [Task]     ***             FoldX 5.1 (c)            ***
+19:44:32 | INFO     | [Task]     ***                                      ***
+19:44:32 | INFO     | [Task]     ***     code by the FoldX Consortium     ***
+19:44:32 | INFO     | [Task]     ***                                      ***
+19:44:32 | INFO     | [Task]     ***     Jesper Borg, Frederic Rousseau   ***
+19:44:32 | INFO     | [Task]     ***    Joost Schymkowitz, Luis Serrano   ***
+19:44:32 | INFO     | [Task]     ***    Peter Vanhee, Erik Verschueren    ***
+19:44:32 | INFO     | [Task]     ***     Lies Baeten, Javier Delgado      ***
